@@ -1,0 +1,1 @@
+- A enum class with a bunch of pre-defined head skin URLs

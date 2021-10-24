@@ -1,0 +1,3 @@
+- Allows variables to be changed in-game through a chest UI
+- Intended for use with [[GameBehaviour]]
+- Use reflection to get properties and names
