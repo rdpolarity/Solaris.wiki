@@ -7,10 +7,12 @@
 	- Here you can attach or spawn [[GameBehaviour]] objects
 
 # Properties/Variables
-- var name :
+- var name : String *required*
 - var description : String *required*
 - var icon : String *required*
-- var Components : Array<[[GameBehaviour]]>
+- var components : Array<[[GameBehaviour]]>
 
 # Methods
 - onParse() *base will start all the*
+- serialize() *turns data into json string*
+- onStart() *runs all components*

@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "_Sidebar.md",
+            "file": "Core/MapManager.md",
             "mode": "source"
           }
         }
@@ -68,7 +68,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Core/MapManager.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -88,11 +88,14 @@
   },
   "active": "38e00be82120c950",
   "lastOpenFiles": [
-    "_Sidebar.md",
-    "_Core/MapObject.md",
-    "_Core/GameBehaviour.md",
-    "_Core/@GameProperty.md",
-    "_Kit/LootChest.md",
+    "Core/MapManager.md",
+    "Core/GameObjectIcon.md",
+    "Core/GameManager.md",
+    "Core/GameBehaviour.md",
+    "Core/@GameProperty.md",
+    "Core/GameObject.md",
+    "Core/MapRegion.md",
+    "Core/SceneManager.md",
     "Core/StateManager.md",
     "Home.md"
   ]
