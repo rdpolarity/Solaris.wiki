@@ -1,0 +1,94 @@
+{
+  "main": {
+    "id": "d90e9b222b7ad48e",
+    "type": "split",
+    "children": [
+      {
+        "id": "38e00be82120c950",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "_Sidebar.md",
+            "mode": "source"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "da197bbf223a9f1b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8837390a79ab2c73",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fca592bf8664245b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "41a80aaeac9c2d5a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e9bcc810fa82a6be",
+    "type": "split",
+    "children": [
+      {
+        "id": "9021b72e2f5ffae5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bb84d7c7aa020626",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "_Sidebar.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "38e00be82120c950",
+  "lastOpenFiles": [
+    "_Sidebar.md",
+    "Home.md"
+  ]
+}
